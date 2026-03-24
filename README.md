@@ -17,15 +17,6 @@ Add profile README
 - 📚 Learning new tools and technologies
 - 🏠 Tinkering with home automation
 
----
-
-## 🌐 Communication
-
-| Context | Language |
-|---------|----------|
-| 💻 Code & GitHub | English |
-| 🇨🇳 Chinese Internet | 中文 |
-| 🌍 Global Internet | English |
 
 ---
 
